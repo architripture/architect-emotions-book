@@ -1,0 +1,46 @@
+:root{--paper:#fdf6ed;--white:#fffdf9;--cream:#fdf6ed;--mist:#faf2ed;--navy:#223f75;--navy2:#193462;--ink:#253958;--text:#253958;--muted:#59617a;--brick:#b33636;--brick2:#90272b;--red:#b33636;--accent:#b33636;--coral:#f9d7d4;--peach:#fbedeb;--blue:#fcf5ee;--yellow:#f9e2df;--mint:#faf0eb;--wash:#faf0eb;--line:#ded4ce;--display:Georgia,serif}
+.light-book .nav{background:var(--paper)}
+.nav__in{border-bottom:1px solid #284b7a40;padding-bottom:12px;color:var(--navy)}
+.light-book .brand{font:34px/1 var(--script)}
+.light-book .nav .house-door{background:var(--navy)}
+.light-book .emotion,.light-book .emotion--x{border-color:#decfcc;background:var(--white)}
+.light-book .emotion--x,.light-book .btn--brick:hover{background:var(--peach);border-color:#dca2a1}
+.light-book .btn--brick{background:var(--navy);color:white;border-color:var(--navy)}
+.light-book .btn--brick:hover{color:var(--navy)}
+.light-book h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}
+#top{background:var(--paper);color:var(--navy)}
+.opening{display:grid;grid-template-columns:45% 49%;justify-content:space-between;grid-template-rows:1fr auto 1fr;padding:22px 0 54px;align-items:center}
+.titlepage{align-self:end;padding:0 0 36px}
+.titlepage h1{font:400 clamp(58px,7vw,92px)/1 var(--serif);letter-spacing:-.055em;margin:0;color:var(--navy)}
+.titlepage h1 em{display:block;font:normal 1.12em/.84 var(--script);letter-spacing:0;transform:rotate(-6deg);margin:-.04em 0 0 .24em;color:var(--brick)}
+#walk{grid-column:2;grid-row:1/4;text-align:center;scroll-margin:16px}
+#walk h2{font:normal clamp(30px,3vw,41px)/1.15 var(--serif);color:var(--navy);margin:0 0 9px}
+#walk p{max-width:385px;margin:0 auto 6px;font:17px/1.42 var(--serif)}
+#walk iframe{display:block;width:100%;aspect-ratio:1/1.03;border:0}
+.wide{display:inline-flex;align-items:center;min-height:38px;font:14px var(--sans);text-underline-offset:4px}
+.firstbook{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:8%;padding:12px 0 0}
+.front img{transform:rotate(-5deg);width:94%;margin:auto;box-shadow:2px 8px 16px #52352430}
+.firstwords{font:18px/1.5 var(--serif)}
+.firstwords p{font:clamp(21px,2vw,27px)/1.18 var(--serif);margin:0 0 15px}
+.firstwords a{display:inline-block;margin-top:17px;color:var(--brick);text-underline-offset:5px}
+.pickbook{display:flex;gap:12px;align-self:start;padding-top:38px}
+.pickbook a{padding:15px 20px;border-radius:40px;text-decoration:none;font:bold 15px/1.3 var(--sans);border:1px solid var(--brick);color:var(--brick);text-align:center}
+.pickbook a:first-child{background:var(--brick);color:white}
+.pickbook a:hover{color:white;background:var(--navy);border-color:var(--navy)}
+@media(max-width:980px){.opening{grid-template-columns:46% 50%}.firstwords{font-size:16px}.pickbook a{font-size:14px;padding:13px 14px}.firstbook{gap:5%}.titlepage{padding-bottom:18px}}
+@media(max-width:760px){.opening{max-width:510px;display:flex;flex-direction:column;padding:8px 0 38px}.light-book .brand{font-size:25px}.titlepage{align-self:center;padding-bottom:22px}.titlepage h1{font-size:clamp(36px,9vw,51px);text-align:center}.titlepage h1 em{display:inline-block;margin:0 0 0 -.03em}#walk{width:100%}#walk h2{font-size:26px}#walk p{font-size:16px;max-width:310px}.firstbook{padding-top:20px}.pickbook{width:100%;padding-top:25px}.pickbook a{flex:1;padding:14px 5px}.nav__in{padding-bottom:8px}.firstwords p{margin-bottom:8px}.firstwords a{margin-top:8px}}
+@media(max-width:370px){.light-book .brand{font-size:21px}.titlepage h1{font-size:31px}.firstwords{font-size:15px}.firstwords p{font-size:18px}}
+
+.walkbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 clamp(10px,2vw,22px)}
+.walkbar button,.walkbar .wide{cursor:pointer;min-height:44px;border:none;background:transparent;color:var(--navy);font:clamp(12px,1.1vw,14px) var(--sans);padding:0;text-decoration:underline;text-underline-offset:4px}
+.walkbar button:hover,.walkbar .wide:hover{color:var(--brick)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+@media(max-width:760px){
+ .opening{padding-top:17px}
+ .titlepage{padding-bottom:12px}
+ .firstbook{padding:20px 0 0;grid-template-columns:40% 1fr;gap:6%}
+ .firstwords a{display:inline-flex;align-items:center;min-height:44px;margin-top:2px}
+ .pickbook{padding-top:21px}
+ #walk{margin-top:35px;padding-top:31px;border-top:1px solid #284b7a40}
+ #walk p{max-width:345px;margin:0 auto 13px;text-wrap:pretty}
+}
